@@ -1,0 +1,818 @@
+/* Estilos Generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    background-color: #f4f4f4;
+    color: #333333;
+}
+
+.container {
+    width: 80%;
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+}
+
+/* Encabezado */
+header {
+    background-color: #24282b;
+    color: #ffffff;
+    padding: 25px 0;
+    border-bottom: 5px solid #1293d4;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header #branding h1 {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header #branding span {
+    color: #1293d4;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav .current a,
+header nav a:hover {
+    color: #1293d4;
+}
+
+/* Banner Principal */
+#showcase {
+    min-height: 400px;
+    background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url('assets/cabecera.jpg') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+
+#showcase h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+#showcase p {
+    font-size: 18px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* Boletín de Suscripción */
+#newsletter {
+    padding: 25px 0;
+    color: #ffffff;
+    background-color: #24282b;
+}
+
+#newsletter .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#newsletter h2 {
+    font-size: 22px;
+}
+
+#newsletter form {
+    display: flex;
+    gap: 5px;
+}
+
+#newsletter input[type="email"] {
+    padding: 10px;
+    height: 38px;
+    width: 250px;
+    border: none;
+    font-size: 14px;
+}
+
+.btn-subscribe {
+    height: 38px;
+    background-color: #e8491d;
+    border: none;
+    padding: 0 20px;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-subscribe:hover {
+    background-color: #cf3d14;
+}
+
+/* Cajas de Servicios */
+#boxes {
+    background-color: #ffffff;
+    padding: 45px 0;
+}
+
+#boxes .container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+
+#boxes .box {
+    padding: 15px;
+}
+
+#boxes .box img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+#boxes .box h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #24282b;
+}
+
+#boxes .box p {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* Pie de Página */
+footer {
+    padding: 25px;
+    color: #ffffff;
+    background-color: #1293d4;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Diseño Responsivo */
+@media (max-width: 768px) {
+    header .container,
+    #newsletter .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        margin-top: 15px;
+        gap: 15px;
+    }
+
+    #showcase h1 {
+        font-size: 34px;
+    }
+
+    #newsletter form {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #newsletter input[type="email"],
+    .btn-subscribe {
+        width: 100%;
+    }
+
+    #boxes .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+/* segundo css */
+
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .contenedor {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .boton1 {
+    height: 38px;
+    background: #e8491d;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  
+  .boton1:hover {
+    background: #cf3d14;
+  }
+  
+  .oscuro {
+    padding: 15px;
+    background: #35424a;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  /* Encabezado */
+  header {
+    background: #24282b;
+    color: #ffffff;
+    padding-top: 25px;
+    min-height: 70px;
+    border-bottom: #1293d4 5px solid;
+  }
+  
+  header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+  }
+  
+  header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+  }
+  
+  header li {
+    display: inline;
+    padding: 0 20px;
+  }
+  
+  header #marca h1 {
+    margin: 0;
+  }
+  
+  header .resaltado,
+  header .actual a {
+    color: #1293d4;
+    font-weight: bold;
+  }
+  
+  header a:hover {
+    color: #cccccc;
+    font-weight: bold;
+  }
+  
+  /* Boletín */
+  #boletin {
+    padding: 15px;
+    color: #ffffff;
+    background: #24282b;
+  }
+  
+  #boletin .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  #boletin h1 {
+    margin: 0;
+  }
+  
+  #boletin input[type="email"] {
+    padding: 4px;
+    height: 38px;
+    width: 250px;
+    border: none;
+  }
+  
+  /* Contenido principal */
+  #main {
+    margin-top: 20px;
+    flex: 1;
+  }
+  
+  #main .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  article#main-col {
+    width: 65%;
+  }
+  
+  article#main-col img {
+    width: 100%;
+    display: block;
+  }
+  
+  aside#lateral {
+    width: 30%;
+    margin-top: 10px;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #1293d4;
+    text-align: center;
+  }
+  
+  @media (max-width: 768px) {
+    header .contenedor,
+    #boletin .contenedor,
+    #main .contenedor {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    header nav ul {
+      margin-top: 15px;
+    }
+  
+    header li {
+      padding: 0 10px;
+    }
+  
+    #boletin form {
+      margin-top: 15px;
+      width: 100%;
+    }
+  
+    #boletin input[type="email"],
+    #boletin .boton1 {
+      width: 100%;
+      margin-bottom: 5px;
+    }
+  
+    article#main-col,
+    aside#lateral {
+      width: 100%;
+      text-align: left;
+    }
+  }
+
+
+
+  /* tercer css*/
+
+
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .contenedor {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .boton1 {
+    height: 38px;
+    background: #e8491d;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  
+  .boton1:hover {
+    background: #cf3d14;
+  }
+  
+  .oscuro {
+    padding: 15px;
+    background: #35424a;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  /* Encabezado */
+  header {
+    background: #24282b;
+    color: #ffffff;
+    padding-top: 25px;
+    min-height: 70px;
+    border-bottom: #1293d4 5px solid;
+  }
+  
+  header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+  }
+  
+  header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+  }
+  
+  header li {
+    display: inline;
+    padding: 0 20px;
+  }
+  
+  header #marca h1 {
+    margin: 0;
+  }
+  
+  header .resaltado,
+  header .actual a {
+    color: #1293d4;
+    font-weight: bold;
+  }
+  
+  header a:hover {
+    color: #cccccc;
+    font-weight: bold;
+  }
+  
+  /* Boletín */
+  #boletin {
+    padding: 15px;
+    color: #ffffff;
+    background: #24282b;
+  }
+  
+  #boletin .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  #boletin h1 {
+    margin: 0;
+  }
+  
+  #boletin input[type="email"] {
+    padding: 4px;
+    height: 38px;
+    width: 250px;
+    border: none;
+  }
+  
+  /* Contenido principal y lista de servicios */
+  #main {
+    margin-top: 20px;
+    flex: 1;
+  }
+  
+  #main .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  article#main-col {
+    width: 65%;
+  }
+  
+  aside#lateral {
+    width: 30%;
+    margin-top: 10px;
+  }
+  
+  ul#servicios li {
+    list-style: none;
+    padding: 20px;
+    border: #cccccc solid 1px;
+    margin-bottom: 5px;
+    background: #e6e6e6;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #1293d4;
+    text-align: center;
+  }
+  
+  @media (max-width: 768px) {
+    header .contenedor,
+    #boletin .contenedor,
+    #main .contenedor {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    header nav ul {
+      margin-top: 15px;
+    }
+  
+    header li {
+      padding: 0 10px;
+    }
+  
+    #boletin form {
+      margin-top: 15px;
+      width: 100%;
+    }
+  
+    #boletin input[type="email"],
+    #boletin .boton1 {
+      width: 100%;
+      margin-bottom: 5px;
+    }
+  
+    article#main-col,
+    aside#lateral {
+      width: 100%;
+      text-align: left;
+    }
+  }
+
+
+  /* contactos css*/
+
+
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .contenedor {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+  }
+  
+  ul {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .boton1 {
+    height: 38px;
+    background: #e8491d;
+    border: 0;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  
+  .boton1:hover {
+    background: #cf3d14;
+  }
+  
+  .oscuro {
+    padding: 15px;
+    background: #35424a;
+    color: #ffffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  
+  /* Encabezado */
+  header {
+    background: #24282b;
+    color: #ffffff;
+    padding-top: 25px;
+    min-height: 70px;
+    border-bottom: #1293d4 5px solid;
+  }
+  
+  header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+  }
+  
+  header a {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+  }
+  
+  header li {
+    display: inline;
+    padding: 0 20px;
+  }
+  
+  header #marca h1 {
+    margin: 0;
+  }
+  
+  header .resaltado,
+  header .actual a {
+    color: #1293d4;
+    font-weight: bold;
+  }
+  
+  header a:hover {
+    color: #cccccc;
+    font-weight: bold;
+  }
+  
+  /* Boletín */
+  #boletin {
+    padding: 15px;
+    color: #ffffff;
+    background: #24282b;
+  }
+  
+  #boletin .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  #boletin h1 {
+    margin: 0;
+  }
+  
+  #boletin input[type="email"] {
+    padding: 4px;
+    height: 38px;
+    width: 250px;
+    border: none;
+  }
+  
+  /* Contenido principal y formulario */
+  #main {
+    margin-top: 20px;
+    flex: 1;
+  }
+  
+  #main .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+  }
+  
+  article#main-col {
+    width: 65%;
+  }
+  
+  aside#lateral {
+    width: 30%;
+    margin-top: 10px;
+  }
+  
+  aside#lateral img {
+    width: 100%;
+    display: block;
+    margin-top: 10px;
+  }
+  
+  #main-col form label {
+    display: block;
+    margin-top: 8px;
+  }
+  
+  #main-col form input[type="text"],
+  #main-col form input[type="email"],
+  #main-col form textarea {
+    width: 100%;
+    height: 35px;
+    border: 1px solid #cccccc;
+    padding: 5px;
+    margin-bottom: 5px;
+  }
+  
+  #main-col form textarea {
+    height: 120px;
+    resize: vertical;
+  }
+  
+  #main-col form input[type="submit"] {
+    width: 100%;
+    height: 40px;
+    background-color: #e8491d;
+    color: #ffffff;
+    border: 0;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  #main-col form input[type="submit"]:hover {
+    background-color: #cf3d14;
+  }
+  
+  /* Footer */
+  footer {
+    padding: 20px;
+    margin-top: 20px;
+    color: #ffffff;
+    background-color: #1293d4;
+    text-align: center;
+  }
+  
+  @media (max-width: 768px) {
+    header .contenedor,
+    #boletin .contenedor,
+    #main .contenedor {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    header nav ul {
+      margin-top: 15px;
+    }
+  
+    header li {
+      padding: 0 10px;
+    }
+  
+    #boletin form {
+      margin-top: 15px;
+      width: 100%;
+    }
+  
+    #boletin input[type="email"],
+    #boletin .boton1 {
+      width: 100%;
+      margin-bottom: 5px;
+    }
+  
+    article#main-col,
+    aside#lateral {
+      width: 100%;
+      text-align: left;
+    }
+  }
